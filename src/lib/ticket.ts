@@ -1,7 +1,5 @@
 import { z } from "zod";
 
-export const PRIORITIES = ["Highest", "High", "Medium", "Low", "Lowest"] as const;
-
 export const TicketSchema = z.object({
   title: z
     .string()
@@ -21,7 +19,7 @@ export const TicketSchema = z.object({
     .array(z.string())
     .describe("Testable Given/When/Then statements the fix must satisfy."),
   priority: z
-    .enum(PRIORITIES)
+    .enum(["Highest", "High", "Medium", "Low", "Lowest"])
     .describe("Jira priority, judged from the user impact visible in the screenshots."),
   needs_info: z
     .array(z.string())
