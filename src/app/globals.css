@@ -3,11 +3,27 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --surface: #f6f6f7;
+  --muted: #5f5f66;
+  --border: #e2e2e5;
+  --accent: #2554d9;
+  --accent-foreground: #ffffff;
+  --danger: #b42318;
+  --warning-surface: #fff6e0;
+  --warning-border: #f0c96a;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-danger: var(--danger);
+  --color-warning-surface: var(--warning-surface);
+  --color-warning-border: var(--warning-border);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
@@ -16,11 +32,19 @@
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
+    --surface: #161618;
+    --muted: #a1a1aa;
+    --border: #2c2c30;
+    --accent: #7c9dff;
+    --accent-foreground: #0a0a0a;
+    --danger: #ff8a7a;
+    --warning-surface: #2a2210;
+    --warning-border: #7a5c1a;
   }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), system-ui, sans-serif;
 }
